@@ -1,0 +1,11 @@
+{
+  "rows_clean": 517412,
+  "bills": 19384,
+  "items": 3990,
+  "customers": 4292,
+  "revenue": 9926074.79,
+  "date_min": "2010-12-01",
+  "date_max": "2011-12-09",
+  "pct_with_customer": 0.7471859949131446,
+  "rows_raw": 522064
+}

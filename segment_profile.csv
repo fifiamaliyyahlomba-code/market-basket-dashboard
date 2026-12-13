@@ -1,0 +1,5 @@
+ClusterID,Pelanggan,Recency,Frequency,Monetary,Segment,% Pelanggan,% Revenue
+0,945,73.0,3.0,953.64,Regular Customers,28.8,25.1
+1,1373,148.0,1.0,238.1,At-Risk / Dormant,41.8,7.5
+2,497,14.0,8.0,2968.94,Champions,15.1,61.0
+3,467,14.0,2.0,548.97,Recent Buyers,14.2,6.5

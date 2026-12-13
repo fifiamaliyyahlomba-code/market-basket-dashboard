@@ -1,0 +1,14 @@
+{
+  "best_alpha": 0.2,
+  "k": 4,
+  "k_top": 10,
+  "ref_date": "2011-09-01",
+  "min_support": 0.01,
+  "min_confidence": 0.2,
+  "n_items_model": 2793,
+  "n_eval_users_test": 1224,
+  "n_eval_users_val": 1388,
+  "cold_start_test": 563,
+  "train_end": "2011-08-31",
+  "val_end": "2011-10-31"
+}

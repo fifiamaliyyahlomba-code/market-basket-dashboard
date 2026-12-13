@@ -1,0 +1,6 @@
+Segmen,Basket,Itemset frequent,Aturan,Rata-rata lift,Rata-rata confidence
+GLOBAL,11124,1034,923,17.83,0.52
+Champions,5513,1322,1591,13.59,0.49
+At-Risk / Dormant,1599,648,265,31.89,0.63
+Recent Buyers,1059,1183,1119,20.01,0.53
+Regular Customers,2953,1300,1142,17.12,0.51

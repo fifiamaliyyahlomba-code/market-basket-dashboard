@@ -1,0 +1,10 @@
+# Untuk menjalankan notebook (analisis penuh). Dashboard hanya butuh requirements.txt
+pandas>=2.2
+numpy>=1.26
+scipy>=1.11
+scikit-learn>=1.4
+mlxtend>=0.23
+matplotlib>=3.8
+xlsxwriter>=3.1
+openpyxl>=3.1
+jupyter

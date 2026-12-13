@@ -1,0 +1,4 @@
+Subset,Periode,Baris,Transaksi,Pelanggan
+Training,01 Dec 2010 – 31 Aug 2011,219944,11141,3282
+Validation,01 Sep 2011 – 31 Oct 2011,86772,3547,2109
+Testing,01 Nov 2011 – 09 Dec 2011,79887,3351,1890

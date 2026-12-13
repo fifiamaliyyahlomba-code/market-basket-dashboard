@@ -1,0 +1,8 @@
+Langkah,Jumlah baris
+Data mentah,522064
+Dibuang: Itemname kosong,1455
+Dibuang: BillNo non-numerik,3
+Dibuang: Quantity <= 0,473
+Dibuang: Price <= 0,583
+Dibuang: item non-produk,2138
+Data bersih,517412
