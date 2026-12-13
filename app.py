@@ -17,6 +17,8 @@ from scipy import sparse
 from sklearn.preprocessing import normalize
 
 DATA = Path(__file__).parent / "data"
+if not DATA.exists():
+    DATA = Path(__file__).parent
 st.set_page_config(page_title="Market Basket — Segmentasi & Rekomendasi", page_icon="🛒", layout="wide")
 
 SEG_COLORS = {"Champions": "#2563eb", "Regular Customers": "#10b981", "Recent Buyers": "#f59e0b",
